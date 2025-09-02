@@ -1,6 +1,6 @@
-"use client"
+"use client";
 
-import type * as React from "react"
+import type * as React from "react";
 import {
   Building2,
   Users,
@@ -30,7 +30,7 @@ import {
   PartyPopper,
   DollarSign,
   Trash2,
-} from "lucide-react"
+} from "lucide-react";
 
 import {
   Sidebar,
@@ -45,10 +45,14 @@ import {
   SidebarMenuSubButton,
   SidebarMenuSubItem,
   SidebarRail,
-} from "@/components/ui/sidebar"
-import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible"
-import { ChevronRight } from "lucide-react"
-import Link from "next/link"
+} from "@/components/ui/sidebar";
+import {
+  Collapsible,
+  CollapsibleContent,
+  CollapsibleTrigger,
+} from "@/components/ui/collapsible";
+import { ChevronRight } from "lucide-react";
+import Link from "next/link";
 
 const menuItems = [
   {
@@ -151,6 +155,32 @@ const menuItems = [
       {
         title: "Blueprints",
         url: "/recipes/blueprints",
+        icon: BookOpen,
+      },
+    ],
+  },
+  {
+    title: "Sales Driven Production",
+    icon: ChefHat,
+    items: [
+      {
+        title: "Manual Planning",
+        url: "/sdpr/manual",
+        icon: BookOpen,
+      },
+      {
+        title: "Demand Console",
+        url: "/sdpr/demand",
+        icon: BookOpen,
+      },
+      {
+        title: "Auto Generated Review",
+        url: "/sdpr/review",
+        icon: BookOpen,
+      },
+      {
+        title: "SDPR Settings",
+        url: "/sdpr/settings",
         icon: BookOpen,
       },
     ],
@@ -333,7 +363,7 @@ const menuItems = [
       },
     ],
   },
-]
+];
 
 export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
   return (
@@ -398,5 +428,5 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
       </SidebarFooter>
       <SidebarRail />
     </Sidebar>
-  )
+  );
 }
